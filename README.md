@@ -29,3 +29,10 @@ The archive contains a sample that behaves like ransomware. Open it **only** if 
 5. You do **static analysis only** (Ghidra) unless you deliberately want to execute the sample inside the sandbox.
 
 **Zip password:** `infected` (the common convention for malware samples).
+
+## Sample source
+
+The sample used in this exercise can be downloaded from:
+https://ln5.sync.com/dl/8a692bf30#9cwn396a-yfe85j6u-8hfj95ss-d9ma6z4k
+
+⚠️ The archive may contain malicious ransomware. Download and open it only inside an isolated VM with a snapshot (see the conditions above). Zip password: `infected`. The link is a third-party source and may become unavailable over time.
